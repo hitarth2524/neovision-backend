@@ -1,0 +1,834 @@
+[
+  {
+    "id": 1,
+    "name": "Neofresh",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "eyedrop",
+      "neofresh"
+    ],
+    "drug": "Moxifloxacin 5mg + Ketorolac Tromethamine 4mg + Benzalkonium Chloride 0.02mg + Hydroxypropyl Methylcellulose 0.5% w/v"
+  },
+  {
+    "id": 2,
+    "name": "Neofresh Gel",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "eyedrop",
+      "neofresh"
+    ],
+    "drug": "Nepafenac"
+  },
+  {
+    "id": 3,
+    "name": "Visimox",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "eyedrop",
+      "visimox"
+    ],
+    "drug": "Moxifloxacin"
+  },
+  {
+    "id": 4,
+    "name": "Visimox D",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "eyedrop",
+      "visimox"
+    ],
+    "drug": "Brimonidine"
+  },
+  {
+    "id": 5,
+    "name": "Neobrom",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "eyedrop",
+      "neobrom"
+    ],
+    "drug": "Olopatadine"
+  },
+  {
+    "id": 6,
+    "name": "Neobrim Tm",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "eyedrop",
+      "neobrim"
+    ],
+    "drug": "Timolol"
+  },
+  {
+    "id": 7,
+    "name": "Neored",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "eyedrop",
+      "neored"
+    ],
+    "drug": "Timolol"
+  },
+  {
+    "id": 8,
+    "name": "Floact",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "Out of Stock",
+    "stockLevel": "out",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "eyedrop",
+      "floact"
+    ],
+    "drug": "Brimonidine"
+  },
+  {
+    "id": 9,
+    "name": "Floact T",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "eyedrop",
+      "floact"
+    ],
+    "drug": "Moxifloxacin"
+  },
+  {
+    "id": 10,
+    "name": "Neopat",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "eyedrop",
+      "neopat"
+    ],
+    "drug": "Olopatadine"
+  },
+  {
+    "id": 11,
+    "name": "Sdnate",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "eyedrop",
+      "sdnate"
+    ],
+    "drug": "Olopatadine"
+  },
+  {
+    "id": 12,
+    "name": "Sdnate Ls",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "eyedrop",
+      "sdnate"
+    ],
+    "drug": "Carboxymethylcellulose"
+  },
+  {
+    "id": 13,
+    "name": "Sdnate Ultra",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "eyedrop",
+      "sdnate"
+    ],
+    "drug": "Olopatadine"
+  },
+  {
+    "id": 14,
+    "name": "Npol Dx Drop",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "eyedrop",
+      "npol"
+    ],
+    "drug": "Brimonidine"
+  },
+  {
+    "id": 15,
+    "name": "Timoact",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "Out of Stock",
+    "stockLevel": "out",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "eyedrop",
+      "timoact"
+    ],
+    "drug": "Nepafenac"
+  },
+  {
+    "id": 16,
+    "name": "Lubmax",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "eyedrop",
+      "lubmax"
+    ],
+    "drug": "Timolol"
+  },
+  {
+    "id": 17,
+    "name": "Npol Hc",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "eyedrop",
+      "npol"
+    ],
+    "drug": "Carboxymethylcellulose"
+  },
+  {
+    "id": 18,
+    "name": "Lotimo",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "eyedrop",
+      "lotimo"
+    ],
+    "drug": "Moxifloxacin"
+  },
+  {
+    "id": 19,
+    "name": "Lotimo Lp",
+    "category": "Eye Drop",
+    "description": "Premium eye drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Eye Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "eyedrop",
+      "lotimo"
+    ],
+    "drug": "Brimonidine"
+  },
+  {
+    "id": 20,
+    "name": "Zibatic",
+    "category": "Ear Drop",
+    "description": "Premium ear drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Ear Drops",
+    "packSize": "15ml Bottle",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "eardrop",
+      "zibatic"
+    ],
+    "drug": "Neomycin"
+  },
+  {
+    "id": 21,
+    "name": "Zibatic Lc",
+    "category": "Ear Drop",
+    "description": "Premium ear drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Ear Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "eardrop",
+      "zibatic"
+    ],
+    "drug": "Ciprofloxacin"
+  },
+  {
+    "id": 22,
+    "name": "Zibawax",
+    "category": "Ear Drop",
+    "description": "Premium ear drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Ear Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "eardrop",
+      "zibawax"
+    ],
+    "drug": "Neomycin"
+  },
+  {
+    "id": 23,
+    "name": "Zibanas",
+    "category": "Ear Drop",
+    "description": "Premium ear drop formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Ear Drops",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "eardrop",
+      "zibanas"
+    ],
+    "drug": "Ofloxacin"
+  },
+  {
+    "id": 24,
+    "name": "Acneo Sp",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "tablet",
+      "acneo"
+    ],
+    "drug": "Aceclofenac"
+  },
+  {
+    "id": 25,
+    "name": "Acneo Th",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "tablet",
+      "acneo"
+    ],
+    "drug": "Azithromycin"
+  },
+  {
+    "id": 26,
+    "name": "Mgpray 1",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "tablet",
+      "mgpray"
+    ],
+    "drug": "Pantoprazole"
+  },
+  {
+    "id": 27,
+    "name": "Mgpray 2",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "tablet",
+      "mgpray"
+    ],
+    "drug": "Diclofenac"
+  },
+  {
+    "id": 28,
+    "name": "Mgpray P2",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "tablet",
+      "mgpray"
+    ],
+    "drug": "Amoxicillin"
+  },
+  {
+    "id": 29,
+    "name": "Depcita 10",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "tablet",
+      "depcita"
+    ],
+    "drug": "Aceclofenac"
+  },
+  {
+    "id": 30,
+    "name": "Depcita Ls",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "tablet",
+      "depcita"
+    ],
+    "drug": "Pantoprazole"
+  },
+  {
+    "id": 31,
+    "name": "Depcita Plus",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "Out of Stock",
+    "stockLevel": "out",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "tablet",
+      "depcita"
+    ],
+    "drug": "Paracetamol"
+  },
+  {
+    "id": 32,
+    "name": "Zibalin Nt",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "tablet",
+      "zibalin"
+    ],
+    "drug": "Azithromycin"
+  },
+  {
+    "id": 33,
+    "name": "Nepflow D 500",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "tablet",
+      "nepflow"
+    ],
+    "drug": "Azithromycin"
+  },
+  {
+    "id": 34,
+    "name": "Flumelth",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "tablet",
+      "flumelth"
+    ],
+    "drug": "Paracetamol"
+  },
+  {
+    "id": 35,
+    "name": "Diflunet 6",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "tablet",
+      "diflunet"
+    ],
+    "drug": "Diclofenac"
+  },
+  {
+    "id": 36,
+    "name": "Esostop 40",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "tablet",
+      "esostop"
+    ],
+    "drug": "Diclofenac"
+  },
+  {
+    "id": 37,
+    "name": "Monek L",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "tablet",
+      "monek"
+    ],
+    "drug": "Aceclofenac"
+  },
+  {
+    "id": 38,
+    "name": "Neovit",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "Out of Stock",
+    "stockLevel": "out",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "tablet",
+      "neovit"
+    ],
+    "drug": "Diclofenac"
+  },
+  {
+    "id": 39,
+    "name": "Sunferol",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "tablet",
+      "sunferol"
+    ],
+    "drug": "Azithromycin"
+  },
+  {
+    "id": 40,
+    "name": "Tab Dl",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "tablet",
+      "tab"
+    ],
+    "drug": "Pantoprazole"
+  },
+  {
+    "id": 41,
+    "name": "Wellted 5",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "tablet",
+      "wellted"
+    ],
+    "drug": "Amoxicillin"
+  },
+  {
+    "id": 42,
+    "name": "Wellted 10",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "tablet",
+      "wellted"
+    ],
+    "drug": "Pantoprazole"
+  },
+  {
+    "id": 43,
+    "name": "Wellted 20",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "tablet",
+      "wellted"
+    ],
+    "drug": "Aceclofenac"
+  },
+  {
+    "id": 44,
+    "name": "Tamsy",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "tablet",
+      "tamsy"
+    ],
+    "drug": "Diclofenac"
+  },
+  {
+    "id": 45,
+    "name": "Tamsy D",
+    "category": "Tablet",
+    "description": "Premium tablet formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Tablets",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "Out of Stock",
+    "stockLevel": "out",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "tablet",
+      "tamsy"
+    ],
+    "drug": "Pantoprazole"
+  },
+  {
+    "id": 46,
+    "name": "Goodrab D",
+    "category": "Capsule",
+    "description": "Premium capsule formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Capsules",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "capsule",
+      "goodrab"
+    ],
+    "drug": "Itraconazole"
+  },
+  {
+    "id": 47,
+    "name": "Etopad",
+    "category": "Capsule",
+    "description": "Premium capsule formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Capsules",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "capsule",
+      "etopad"
+    ],
+    "drug": "Omeprazole"
+  },
+  {
+    "id": 48,
+    "name": "Pdpray Dsr",
+    "category": "Capsule",
+    "description": "Premium capsule formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Capsules",
+    "packSize": "10x10 Alu-Alu",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "capsule",
+      "pdpray"
+    ],
+    "drug": "Itraconazole"
+  },
+  {
+    "id": 49,
+    "name": "Neonasal Spray",
+    "category": "Nasal Spray",
+    "description": "Premium nasal spray formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Nasal Spray",
+    "packSize": "15ml Bottle",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "nasalspray",
+      "neonasal"
+    ],
+    "drug": "Oxymetazoline"
+  },
+  {
+    "id": 50,
+    "name": "Clearbreathe",
+    "category": "Nasal Spray",
+    "description": "Premium nasal spray formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Nasal Spray",
+    "packSize": "15ml Bottle",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDnzaPHk4XD_Kbq-1sIRRKxRVLQM944WwRUPT34SHPAS2UnAp80TG0Q1etpCeRdQvGw7BzA-EGba3gpJLB6BvNnAY-BIeMjmaZPVbs9vmozyZV4W_LwzUi-05y8AIflqXeqs9ZavA-4IiwMCJVYMMzPagZXBkRNLzDesgivxNq8QNcn9VhV4Bmyhv3fuCvowtzHedIwZ8hoFVBO1aS7YWYAdS0_dtBjFW3DCnFVjzg80O7IKIj-BD-x5WYeK0PFgt3LZdasZW_2Jx0",
+    "tags": [
+      "nasalspray",
+      "clearbreathe"
+    ],
+    "drug": "Fluticasone"
+  },
+  {
+    "id": 51,
+    "name": "Neolube Gel",
+    "category": "Lubricant Gel",
+    "description": "Premium lubricant gel formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Lubricant Gel",
+    "packSize": "30g Tube",
+    "stock": "Low Stock",
+    "stockLevel": "low",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5QBqJPXJpJbMUdQ_si2nEq0_m4KDZO_LlVvGkRO3LwdGJPCJugU5BuRgiRCSi2qlXglygeBatCZAdHb8xjRvkaIG6TL0v5CGhhhHntnovdWvtf2zTWnN6SAY0hhZ8x-ikiyXLUzWv-oBQk1kRN4p05UyO8dzpmJWf3LA6OOD7MfB9WJ286ZQXabGxaH4hezKyRJSLzZ2CmOwvYhdDPCa3ObUFJwg-k9fsCG5O9fnfHSEydBYPhEb3WwCbhqrLLpr5UNwG8bZ49EU",
+    "tags": [
+      "lubricantgel",
+      "neolube"
+    ],
+    "drug": "Lignocaine"
+  },
+  {
+    "id": 52,
+    "name": "Dermaheal Gel",
+    "category": "Lubricant Gel",
+    "description": "Premium lubricant gel formulation manufactured under strict quality standards. Ensuring safe and precise delivery.",
+    "form": "Lubricant Gel",
+    "packSize": "30g Tube",
+    "stock": "In Stock",
+    "stockLevel": "high",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCa_wQvbfZN0_kbeMelM7inbGdxFssoBMj3VSfBn_dGGu6Zar_cwjamKVuZd0Ht6RKogMJqGrQQMzcCwlOYM0YQwFbSCXIGimhvpaNelGKd4wxYDssVxvA1GtfCeSiJR1w3p9idAhrt2RqnEhuPMU1RxvEnCfPLIOd49njL6eU3d7F-qp-lDBfUjYIqBxjKQcxwA36EhAe3umqfInjusTjLFQMPaYZXjFgoLVCpqfqwE_4Y4KljE2OFKo8sYwsMkRta8QN0luy_pKw",
+    "tags": [
+      "lubricantgel",
+      "dermaheal"
+    ],
+    "drug": "Diclofenac Diethylamine"
+  }
+]
